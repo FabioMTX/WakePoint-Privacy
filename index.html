@@ -2,221 +2,382 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Política de Privacidade — WakePoint</title>
   <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --primary: #6d4aff;
+      --primary-soft: #f3f0ff;
+      --title: #111827;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
     body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
       font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.6;
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 0 20px;
-      color: #222;
-      background-color: #ffffff;
+      line-height: 1.65;
     }
-    h1, h2, h3 {
-      color: #111;
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 80px;
     }
+
+    h1, h2, h3, h4 {
+      color: var(--title);
+      line-height: 1.25;
+    }
+
     h1 {
-      border-bottom: 2px solid #eee;
-      padding-bottom: 10px;
+      font-size: 2rem;
+      margin: 0 0 8px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border);
     }
+
     h2 {
-      margin-top: 30px;
+      margin-top: 36px;
+      font-size: 1.45rem;
     }
+
     h3 {
-      margin-top: 20px;
+      margin-top: 26px;
+      font-size: 1.1rem;
     }
+
+    h4 {
+      margin-top: 18px;
+      font-size: 1rem;
+    }
+
     p {
-      margin: 10px 0;
+      margin: 12px 0;
     }
+
     ul {
-      margin: 10px 0 10px 20px;
+      margin: 10px 0 10px 22px;
+      padding: 0;
     }
+
     li {
-      margin-bottom: 6px;
+      margin: 6px 0;
     }
-    .container {
-      margin-bottom: 40px;
+
+    .meta {
+      color: var(--muted);
+      margin-bottom: 18px;
     }
-    .footer {
-      margin-top: 40px;
-      font-size: 14px;
-      color: #555;
-      border-top: 1px solid #eee;
-      padding-top: 20px;
+
+    .card {
+      background: var(--primary-soft);
+      border: 1px solid #ddd6fe;
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 20px 0;
     }
+
     a {
-      color: #5a3ed9;
+      color: var(--primary);
       text-decoration: none;
+      word-break: break-word;
     }
+
     a:hover {
       text-decoration: underline;
+    }
+
+    .footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    strong {
+      color: var(--title);
     }
   </style>
 </head>
 <body>
+  <main class="wrap">
+    <h1>Política de Privacidade — WakePoint</h1>
+    <p class="meta"><strong>Última atualização:</strong> 30 de março de 2026</p>
 
-<div class="container">
+    <h2>1. Introdução</h2>
+    <p>
+      O WakePoint é um aplicativo Android de alarme baseado em localização geográfica.
+      Esta Política de Privacidade explica quais dados podem ser tratados pelo aplicativo,
+      para quais finalidades eles são utilizados e como o usuário pode exercer controle
+      sobre essas informações.
+    </p>
+    <p>
+      Ao utilizar o WakePoint, você concorda com esta Política de Privacidade.
+    </p>
 
-<h1>Política de Privacidade — WakePoint</h1>
-<p><strong>Última atualização:</strong> 30 de março de 2026</p>
+    <h2>2. Dados que o WakePoint trata</h2>
 
-<h2>1. Introdução</h2>
-<p>
-O WakePoint é um aplicativo Android de alarme baseado em localização geográfica.
-Esta Política de Privacidade descreve como os dados são coletados, utilizados e protegidos.
-</p>
-<p>
-Ao utilizar o aplicativo, você concorda com os termos desta política.
-</p>
+    <h3>2.1 Dados de localização</h3>
+    <p>
+      O WakePoint acessa a localização do dispositivo <strong>somente durante sessões ativas de alarme</strong>,
+      com a finalidade de:
+    </p>
+    <ul>
+      <li>monitorar a proximidade do usuário em relação ao destino definido;</li>
+      <li>determinar o momento correto de disparo do alarme.</li>
+    </ul>
+    <p>
+      A localização tratada pelo app segue estas regras:
+    </p>
+    <ul>
+      <li>não é usada para rastreamento contínuo fora de uma sessão ativa de alarme;</li>
+      <li>não é vendida;</li>
+      <li>não é compartilhada com anunciantes;</li>
+      <li>não é associada aos dados de Analytics ou Crashlytics;</li>
+      <li>não é transmitida a servidores do WakePoint, pois o app é offline-first e não possui backend próprio.</li>
+    </ul>
+    <p>
+      Enquanto a localização estiver em uso para monitoramento, o aplicativo mantém
+      uma <strong>notificação persistente visível</strong>, informando que a sessão está ativa.
+    </p>
 
-<h2>2. Coleta e Uso de Dados</h2>
+    <h3>2.2 Dados armazenados localmente no dispositivo</h3>
+    <p>
+      O WakePoint pode armazenar localmente no dispositivo dados necessários ao funcionamento do app, como:
+    </p>
+    <ul>
+      <li>alarmes configurados;</li>
+      <li>destinos, raios e janelas de horário;</li>
+      <li>favoritos e histórico de destinos, quando aplicável;</li>
+      <li>preferências do usuário, como tema e estado de onboarding;</li>
+      <li>estado interno de funcionamento e monitoramento do aplicativo.</li>
+    </ul>
+    <p>
+      Esses dados permanecem no próprio dispositivo do usuário e não são enviados para um servidor do WakePoint.
+    </p>
 
-<h3>2.1 Dados de Localização</h3>
-<p>
-O WakePoint acessa a localização do dispositivo <strong>exclusivamente durante sessões ativas de alarme</strong>.
-</p>
-<ul>
-  <li>Monitorar a proximidade do usuário em relação ao destino</li>
-  <li>Determinar o momento de disparo do alarme</li>
-</ul>
-<p><strong>Importante:</strong></p>
-<ul>
-  <li>Não armazenamos a localização permanentemente</li>
-  <li>Não enviamos dados de localização para servidores</li>
-  <li>Não realizamos rastreamento contínuo</li>
-</ul>
-<p>
-O monitoramento ocorre apenas com uma <strong>notificação persistente visível</strong>.
-</p>
+    <h3>2.3 Dados de diagnóstico e uso — Firebase</h3>
+    <p>
+      O WakePoint utiliza serviços do <strong>Google Firebase</strong> para diagnóstico técnico e análise de uso.
+    </p>
 
-<h3>2.2 Dados Armazenados no Dispositivo</h3>
-<ul>
-  <li>Alarmes configurados</li>
-  <li>Favoritos</li>
-  <li>Preferências do usuário</li>
-  <li>Estado do aplicativo</li>
-</ul>
-<p>
-Esses dados ficam <strong>exclusivamente no dispositivo</strong> e não são enviados para servidores.
-</p>
+    <h4>Firebase Crashlytics</h4>
+    <p>
+      O Firebase Crashlytics é utilizado para identificar, registrar e diagnosticar falhas técnicas do aplicativo.
+    </p>
+    <p>
+      Os dados processados podem incluir:
+    </p>
+    <ul>
+      <li>modelo do dispositivo;</li>
+      <li>versão do sistema operacional;</li>
+      <li>versão do aplicativo;</li>
+      <li>informações técnicas do erro, stack traces e estado de execução no momento da falha.</li>
+    </ul>
+    <p>
+      O WakePoint não utiliza o Crashlytics para coletar:
+    </p>
+    <ul>
+      <li>dados de localização do usuário;</li>
+      <li>conteúdo pessoal inserido pelo usuário;</li>
+      <li>dados financeiros.</li>
+    </ul>
 
-<h3>2.3 Dados de Uso e Diagnóstico (Firebase)</h3>
+    <h4>Firebase Analytics</h4>
+    <p>
+      O Firebase Analytics é utilizado para entender como o aplicativo é usado e orientar melhorias de produto,
+      estabilidade e usabilidade.
+    </p>
+    <p>
+      Os dados processados podem incluir:
+    </p>
+    <ul>
+      <li>eventos de uso, como criação, ativação, cancelamento e disparo de alarmes;</li>
+      <li>interações com telas e funcionalidades;</li>
+      <li>informações gerais do dispositivo e da sessão de uso.</li>
+    </ul>
+    <p>
+      O WakePoint <strong>não associa dados de Analytics ou Crashlytics à localização do usuário</strong>.
+    </p>
+    <p>
+      Mais informações sobre privacidade do Firebase:
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">
+        https://firebase.google.com/support/privacy
+      </a>
+    </p>
 
-<h4>Firebase Crashlytics</h4>
-<ul>
-  <li>Identificação de falhas</li>
-  <li>Diagnóstico técnico</li>
-</ul>
-<p>Pode coletar:</p>
-<ul>
-  <li>Modelo do dispositivo</li>
-  <li>Versão do sistema</li>
-  <li>Informações técnicas do erro</li>
-</ul>
-<p><strong>Não coleta:</strong> localização ou dados pessoais identificáveis.</p>
+    <h3>2.4 Publicidade — Google AdMob e Advertising ID</h3>
+    <p>
+      A versão gratuita do WakePoint pode exibir anúncios por meio do <strong>Google AdMob</strong>.
+    </p>
+    <p>
+      Para exibição e medição de anúncios, o AdMob pode processar dados como:
+    </p>
+    <ul>
+      <li>Advertising ID do dispositivo Android;</li>
+      <li>identificadores de dispositivo e informações técnicas básicas;</li>
+      <li>dados de interação com anúncios, como visualizações e cliques;</li>
+      <li>informações necessárias para medição de desempenho, limitação de frequência e prevenção de fraude.</li>
+    </ul>
+    <p>
+      O Advertising ID pode ser usado pelos serviços de anúncios do Google para personalização,
+      medição e entrega de publicidade, conforme as configurações do dispositivo e da conta do usuário.
+    </p>
+    <p>
+      O usuário pode limitar ou redefinir o Advertising ID nas configurações do Android,
+      de acordo com os controles disponibilizados pelo próprio sistema operacional e pelo Google.
+    </p>
+    <p>
+      O usuário também pode gerenciar suas preferências de anúncios em:
+      <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">
+        https://adssettings.google.com
+      </a>
+    </p>
+    <p>
+      Mais informações sobre a política de privacidade do Google:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+        https://policies.google.com/privacy
+      </a>
+    </p>
 
-<h4>Firebase Analytics</h4>
-<ul>
-  <li>Análise de uso do aplicativo</li>
-  <li>Melhoria de funcionalidades</li>
-</ul>
-<p>Pode coletar:</p>
-<ul>
-  <li>Eventos de uso</li>
-  <li>Tempo de uso</li>
-  <li>Interações com telas</li>
-</ul>
+    <h3>2.5 Compras no aplicativo</h3>
+    <p>
+      O WakePoint oferece compras dentro do aplicativo para desbloqueio de funcionalidades premium.
+      Essas transações são processadas pela <strong>Google Play</strong>.
+    </p>
+    <p>
+      O WakePoint não coleta nem armazena diretamente:
+    </p>
+    <ul>
+      <li>número de cartão;</li>
+      <li>dados bancários;</li>
+      <li>outras informações financeiras de pagamento.</li>
+    </ul>
 
-<p><strong>Importante:</strong> não associamos dados de analytics com localização.</p>
+    <h2>3. Finalidades do tratamento de dados</h2>
+    <p>Os dados tratados pelo WakePoint são utilizados para:</p>
+    <ul>
+      <li>executar o alarme por localização solicitado pelo usuário;</li>
+      <li>armazenar configurações e preferências no próprio dispositivo;</li>
+      <li>diagnosticar falhas técnicas e melhorar a estabilidade do aplicativo;</li>
+      <li>analisar uso agregado do produto para melhoria de funcionalidades;</li>
+      <li>exibir e medir anúncios na versão gratuita;</li>
+      <li>processar recursos premium via Google Play.</li>
+    </ul>
 
-<p>
-Mais informações:
-<a href="https://firebase.google.com/support/privacy" target="_blank">
-https://firebase.google.com/support/privacy
-</a>
-</p>
+    <h2>4. Compartilhamento de dados</h2>
+    <p>
+      O WakePoint não vende dados pessoais do usuário.
+    </p>
+    <p>
+      Alguns dados podem ser processados por terceiros estritamente necessários ao funcionamento de partes do serviço,
+      incluindo:
+    </p>
+    <ul>
+      <li>Google Firebase (Analytics e Crashlytics);</li>
+      <li>Google AdMob;</li>
+      <li>Google Play Services e Google Play Billing.</li>
+    </ul>
+    <p>
+      Fora dessas hipóteses, o WakePoint não compartilha dados pessoais, salvo quando houver obrigação legal aplicável.
+    </p>
 
-<h3>2.4 Publicidade (AdMob)</h3>
-<p>
-O aplicativo utiliza Google AdMob para exibição de anúncios.
-</p>
-<ul>
-  <li>Identificadores de dispositivo</li>
-  <li>Interação com anúncios</li>
-</ul>
-<p>
-Mais informações:
-<a href="https://policies.google.com/privacy" target="_blank">
-https://policies.google.com/privacy
-</a>
-</p>
+    <h2>5. Permissões utilizadas</h2>
+    <p>O WakePoint solicita permissões compatíveis com suas funcionalidades, incluindo:</p>
+    <ul>
+      <li><strong>Localização precisa e aproximada</strong> — para monitoramento do destino durante alarmes ativos;</li>
+      <li><strong>Notificações</strong> — para alertas de monitoramento, aviso e disparo do alarme;</li>
+      <li><strong>Vibração</strong> — para reforço do alerta;</li>
+      <li><strong>Alarmes exatos</strong> — para controle de janelas e encerramentos programados.</li>
+    </ul>
+    <p>
+      O aplicativo não usa a localização para rastreamento contínuo fora do contexto funcional do alarme ativo.
+    </p>
 
-<h3>2.5 Compras no Aplicativo</h3>
-<p>
-Compras são processadas pela Google Play. Nenhum dado financeiro é armazenado pelo app.
-</p>
+    <h2>6. Segurança</h2>
+    <p>
+      O WakePoint adota medidas técnicas razoáveis para proteger as informações tratadas pelo aplicativo, incluindo:
+    </p>
+    <ul>
+      <li>uso de APIs oficiais do Android e do Google;</li>
+      <li>armazenamento local de dados de funcionamento no próprio dispositivo;</li>
+      <li>ausência de backend próprio para centralização de dados pessoais.</li>
+    </ul>
+    <p>
+      Os dados transmitidos por serviços de terceiros utilizados pelo aplicativo
+      (como Firebase e Google AdMob) são protegidos por criptografia em trânsito
+      (HTTPS/TLS).
+    </p>
 
-<h2>3. Permissões Utilizadas</h2>
-<ul>
-  <li>Localização (precisa e aproximada)</li>
-  <li>Notificações</li>
-  <li>Vibração</li>
-  <li>Alarmes exatos</li>
-</ul>
-<p>
-O aplicativo não utiliza localização em segundo plano contínuo.
-</p>
+    <h2>7. Retenção e exclusão de dados</h2>
+    <p>
+      Os dados locais do WakePoint permanecem armazenados no dispositivo até que sejam removidos pelo próprio usuário
+      ou até que o aplicativo seja desinstalado.
+    </p>
 
-<h2>4. Compartilhamento de Dados</h2>
-<p>
-O WakePoint não vende nem compartilha dados pessoais.
-</p>
-<p>Exceções:</p>
-<ul>
-  <li>Google Firebase</li>
-  <li>Google AdMob</li>
-  <li>Google Play Services</li>
-</ul>
+    <div class="card">
+      <strong>Exclusão de dados</strong>
+      <p>
+        Como regra geral, os dados do WakePoint ficam armazenados localmente no dispositivo. O usuário pode excluir
+        esses dados de diferentes formas:
+      </p>
+      <ul>
+        <li>removendo alarmes, favoritos e outras informações diretamente dentro do app, quando houver essa opção;</li>
+        <li>limpando os dados do aplicativo nas configurações do Android;</li>
+        <li>desinstalando o aplicativo do dispositivo.</li>
+      </ul>
+      <p>
+        Para dados eventualmente processados por serviços de terceiros, como Firebase e AdMob, o tratamento ocorre
+        conforme as políticas e retenções definidas por esses próprios provedores.
+      </p>
+      <p>
+        O usuário também pode solicitar esclarecimentos ou solicitar a exclusão de dados,
+        quando aplicável, entrando em contato pelo e-mail informado nesta política.
+      </p>
+    </div>
 
-<h2>5. Segurança</h2>
-<p>
-Os dados são armazenados localmente com uso de APIs oficiais do Android.
-</p>
+    <h2>8. Direitos e controles do usuário</h2>
+    <p>O usuário pode, a qualquer momento:</p>
+    <ul>
+      <li>revogar permissões nas configurações do Android;</li>
+      <li>redefinir ou limitar o Advertising ID, conforme os controles do sistema;</li>
+      <li>excluir dados locais do app limpando os dados do aplicativo ou desinstalando-o;</li>
+      <li>deixar de visualizar anúncios ao adquirir a versão premium, quando aplicável.</li>
+    </ul>
 
-<h2>6. Retenção de Dados</h2>
-<p>
-Os dados permanecem até exclusão pelo usuário ou desinstalação do aplicativo.
-</p>
+    <h2>9. Crianças</h2>
+    <p>
+      O WakePoint não é direcionado a crianças menores de 13 anos e não foi projetado para coletar intencionalmente
+      dados pessoais de crianças.
+    </p>
 
-<h2>7. Direitos do Usuário</h2>
-<ul>
-  <li>Revogar permissões</li>
-  <li>Excluir dados desinstalando o app</li>
-  <li>Remover anúncios via versão premium</li>
-</ul>
+    <h2>10. Alterações nesta Política</h2>
+    <p>
+      Esta Política de Privacidade pode ser atualizada periodicamente. Sempre que houver alteração relevante,
+      a nova versão passará a valer a partir da data de atualização informada no topo desta página.
+    </p>
 
-<h2>8. Público-Alvo</h2>
-<p>
-O app não é destinado a menores de 13 anos.
-</p>
+    <h2>11. Contato</h2>
+    <p>
+      Em caso de dúvidas, solicitações ou questões relacionadas à privacidade:
+    </p>
+    <p>
+      <strong>E-mail:</strong> artea.apps@gmail.com
+    </p>
 
-<h2>9. Alterações nesta Política</h2>
-<p>
-Esta política pode ser atualizada a qualquer momento.
-</p>
-
-<h2>10. Contato</h2>
-<p>
-Email: <strong>artea.apps@gmail.com</strong>
-</p>
-
-</div>
-
-<div class="footer">
-  <p>WakePoint © 2026</p>
-</div>
-
+    <div class="footer">
+      WakePoint © 2026
+    </div>
+  </main>
 </body>
 </html>
