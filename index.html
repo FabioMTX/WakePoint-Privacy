@@ -141,15 +141,22 @@
     </p>
     <ul>
       <li>não é usada para rastreamento contínuo fora de uma sessão ativa de alarme;</li>
+      <li>não é armazenada permanentemente;</li>
       <li>não é vendida;</li>
+      <li>não é compartilhada com terceiros;</li>
       <li>não é compartilhada com anunciantes;</li>
       <li>não é associada aos dados de Analytics ou Crashlytics;</li>
       <li>não é transmitida a servidores do WakePoint, pois o app é offline-first e não possui backend próprio.</li>
     </ul>
+     <p>
+      A localização do usuário é processada <strong>exclusivamente no próprio dispositivo (on-device)</strong>,
+      sem envio para servidores do WakePoint ou terceiros.
+    </p>
     <p>
       Enquanto a localização estiver em uso para monitoramento, o aplicativo mantém
       uma <strong>notificação persistente visível</strong>, informando que a sessão está ativa.
     </p>
+
 
     <h3>2.2 Dados armazenados localmente no dispositivo</h3>
     <p>
